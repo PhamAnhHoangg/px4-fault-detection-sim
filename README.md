@@ -4,9 +4,9 @@
 
 Status (2026-11-21): tested on 18 flights in PX4's built-in simulator (SIH) and 18 flights in PX4 with Gazebo Harmonic (3D, rc_cessna): normal flights, engine cuts and elevator faults. It also runs live next to the plane with a browser dashboard (five live Gazebo flights, alarm 1.8 to about 4 s after the fault, no false alarms). Simulation only: no real flight data from this setup yet.
 
-A test harness that runs a UAV fault detector on simulated flights of a PX4 fixed-wing drone (a small RC plane: the SIH fixed-wing airframe and the Gazebo rc_cessna), cuts the engine at a known time, and measures how well the detector finds it. The detector follows the method of the separate project [alfa-fault-detection](https://github.com/PhamAnhHoangg/alfa-fault-detection).
+A test harness that runs a UAV fault detector on simulated flights of a PX4 fixed-wing UAV (a small RC plane: the SIH fixed-wing airframe and the Gazebo rc_cessna), cuts the engine at a known time, and measures how well the detector finds it. The detector follows the method of the separate project [alfa-fault-detection](https://github.com/PhamAnhHoangg/alfa-fault-detection).
 
-The fixed-wing drone is chosen on purpose: the ALFA flights also come from a fixed-wing drone, so the detector meets the same kind of aircraft and faults (engine, elevator). This repo does not fly a quadcopter; a motor fault on a multirotor would need its own faults and features.
+The fixed-wing UAV is chosen on purpose: the ALFA flights also come from a fixed-wing UAV, so the detector meets the same kind of aircraft and faults (engine, elevator). This repo does not fly a quadcopter; a motor fault on a multirotor would need its own faults and features.
 
 
 ![Gazebo chase camera and live dashboard side by side: engine cut at 25.4 s, alarm at 28 s, the plane noses down and sinks](docs/demo_side_by_side.gif)
